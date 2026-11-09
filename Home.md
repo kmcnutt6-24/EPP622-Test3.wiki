@@ -78,7 +78,7 @@ samtools stats "${SAMPLE}.bam" > "${SAMPLE}.stats.txt"
 samtools coverage "${SAMPLE}.bam" > "${SAMPLE}.coverage.txt"
 
 # Run loop 
-bash minimap2.qsh
+sbatch minimap2.qsh
 ```
 Full Path: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2
 
