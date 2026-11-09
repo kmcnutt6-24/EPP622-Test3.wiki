@@ -22,3 +22,62 @@ Raw data has already been trimmed using fastplong
 
 # Step 1 Minimap2 
 ```
+# Make minimap2 directory in mytest3/analyses
+mkdir 01_minimap2
+cd 01_minimap2
+
+# Create slurm script 
+nano minimap2.qsh
+
+# Loop in minimap2.sh to run 
+
+#!/bin/bash
+#SBATCH --job-name=minimap2_WG
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=campus
+#SBATCH --qos=campus
+#SBATCH --time=08:00:00
+#SBATCH --mem=60G
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=kmcnutt6@utk.edu
+
+# Activate conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
+
+# Set directories
+WORK=/lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3
+RAW=$WORK/raw
+REF=$RAW/AppSpring_1.0.0_Hap1.Chr.fasta
+
+# Move into Minimap2 output directory
+cd $WORK/analyses/01_minimap2
+
+# Input FASTQ file
+FASTQ=$RAW/CherBrave3.fq.gz
+SAMPLE="CherBrave3"
+
+# Run Minimap2 against the whole-genome reference
+minimap2 \
+-a -x map-hifi \
+-t 7 \
+"$REF" \
+"$FASTQ" \
+| samtools sort -@ 7 -m 4G -O BAM \
+-o "${SAMPLE}.bam"
+
+# Index BAM file
+samtools index "${SAMPLE}.bam"
+
+# Generate alignment statistics
+samtools stats "${SAMPLE}.bam" > "${SAMPLE}.stats.txt"
+
+# Generate coverage statistics
+samtools coverage "${SAMPLE}.bam" > "${SAMPLE}.coverage.txt"
+
+# Run loop 
+bash minimap2.qsh
+```
+
