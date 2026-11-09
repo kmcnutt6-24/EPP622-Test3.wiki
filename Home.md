@@ -20,7 +20,7 @@ conda activate svs
 ```
 Raw data has already been trimmed using fastplong 
 
-# Step 1 Minimap2 
+# Step 1: Minimap2 
 ```
 # Make minimap2 directory in mytest3/analyses
 mkdir 01_minimap2
