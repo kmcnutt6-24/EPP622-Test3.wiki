@@ -20,7 +20,7 @@ conda activate svs
 ```
 Raw data has already been trimmed using fastplong 
 
-# Step 1: Minimap2 
+# Step 1: Minimap2 and Generate Mapping Stats using BAM
 ```
 # Make minimap2 directory in mytest3/analyses
 mkdir 01_minimap2
@@ -80,4 +80,4 @@ samtools coverage "${SAMPLE}.bam" > "${SAMPLE}.coverage.txt"
 # Run loop 
 bash minimap2.qsh
 ```
-
+# Step 2: Call Structural Variants on BAM Files with cuteSV 
