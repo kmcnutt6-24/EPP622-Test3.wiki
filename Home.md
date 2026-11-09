@@ -10,5 +10,5 @@ mkdir raw
 
 # Copy raw data to the new raw directory 
 cd raw 
-cp -r /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/raw 
+cp -r /lustre/isaac24/proj/UTK0505/test3_option1/raw_hifi_reads/CherBrave3.fq.gz /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/raw 
 ```
