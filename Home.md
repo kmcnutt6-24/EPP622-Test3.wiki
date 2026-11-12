@@ -144,5 +144,6 @@ done
 # Run 
 sbatch cutesv.qsh
 ```
+Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv
 
 # Step 3: Generate Statistics on the VCP 
