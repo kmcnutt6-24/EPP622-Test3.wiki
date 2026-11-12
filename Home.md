@@ -80,6 +80,8 @@ samtools coverage "${SAMPLE}.bam" > "${SAMPLE}.coverage.txt"
 sbatch minimap2.qsh
 ```
 Full Path to Bam File: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2
+/lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2/CherBrave3.coverage.txt
+/lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2/CherBrave3.stats.txt
 
 # Step 2: Call Structural Variants on BAM Files with cuteSV 
 ```
@@ -147,3 +149,8 @@ sbatch cutesv.qsh
 Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv
 
 # Step 3: Generate Statistics on the VCP 
+```
+SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
+```
+Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv/CherBrave3.vcf.stats.txt 
+
