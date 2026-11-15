@@ -154,7 +154,9 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
 Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv/CherBrave3.vcf.stats.txt 
 
-# Analysis 
+# Analysis/Reflection
+Stats from bam file path: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2/CherBrave3.stats.txt 
+Stats from vcf file path: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv/CherBrave3.vcf.stats.txt
 Table chromosome 9 results to whole genome:
  
 | Len | Del 9 | Del whole | Dup 9 | Dup whole | Inv 9 | Inv whole | INS 9 | INS whole | TRA 9 | TRA whole |UNK 9 | UNK whole |
@@ -164,3 +166,5 @@ Table chromosome 9 results to whole genome:
 | 100-1000bp | / | / | 5529 | 9570 | 104 | 8 | 57 | 103 | 4115 | 8405 | 0 | 0 |
 | 1000-10000bp | / | / | 2411 | 5589 | 338 | 79 | 73 | 97 | 2712 | 3731 | 0 | 0 |
 | 10000+bp | / | / | 666 | 1779 | 87 | 87 | 67 | 134 | 61 | 144 | 0 | 0 |
+
+Comparing the chromosome 9 and whole-genome results, the number of total SV calls increased from 30,095 in just chromosome 9 to 77,886 in the whole-genome. On chromosome 9 there were 3,892 deletions, 11,716 duplications, 532 inversions, 4,037 insertions, and 9,918 translocations. In the whole-genome there were 14,986 deletions, 26,170 duplications, 174 inversions, 13,267 insertions, and 23,289 translocations. One red flag I would is that there are more inversions on chromosome 9 then the whole-genome (532 vs 174), since the whole-genome is much larger it would make sense that there are more inversions, but I am observing the opposite. Reads from other chromosomes may incorrectly align to chromosome 9 when using a partial reference, resulting in more false-positive SV calls. A situation where only a partial reference might be available is when studying a new species that still has an incomplete genome. This could lead to incorrectly identified variants and drawing inaccurate conclusions. 
