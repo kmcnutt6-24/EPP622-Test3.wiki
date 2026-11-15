@@ -156,7 +156,9 @@ Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cu
 
 # Analysis/Reflection
 Stats from bam file path: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/01_minimap2/CherBrave3.stats.txt 
+
 Stats from vcf file path: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv/CherBrave3.vcf.stats.txt
+
 Table chromosome 9 results to whole genome:
  
 | Len | Del 9 | Del whole | Dup 9 | Dup whole | Inv 9 | Inv whole | INS 9 | INS whole | TRA 9 | TRA whole |UNK 9 | UNK whole |
