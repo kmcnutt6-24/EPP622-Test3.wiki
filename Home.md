@@ -154,3 +154,13 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
 Full Path to Files: /lustre/isaac24/proj/UTK0505/kmcnutt6/mytest3/analyses/02_cutesv/CherBrave3.vcf.stats.txt 
 
+# Analysis 
+Table chromosome 9 results to whole genome:
+ 
+| Len | Del 9 | Del whole | Dup 9 | Dup whole | Inv 9 | Inv whole | INS 9 | INS whole | TRA 9 | TRA whole |UNK 9 | UNK whole |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0-50bp | 3892 | 14986 | 0 | 0 | 3 | 0 | 3836 | 12933 | 0 | 2828 | 0 | 0 |
+| 50-100bp | / | / | 3110 | 9232 | 0 | 0 | 4 | 0 | 3030 | 8181 | 0 | 0 |
+| 100-1000bp | / | / | 5529 | 9570 | 104 | 8 | 57 | 103 | 4115 | 8405 | 0 | 0 |
+| 1000-10000bp | / | / | 2411 | 5589 | 338 | 79 | 73 | 97 | 2712 | 3731 | 0 | 0 |
+| 10000+bp | / | / | 666 | 1779 | 87 | 87 | 67 | 134 | 61 | 144 | 0 | 0 |
